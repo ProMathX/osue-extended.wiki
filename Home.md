@@ -18,7 +18,7 @@ Please consider our coding guidelines published in the TUWEL course.
 
 ## Tutorials
 
-* [[OSUE-Einführungstutorial]] (the lab basics, in German)
+* [[OSUE Einführungstutorial]] (the lab basics, in German)
 * [[Doxygen Primer]]
 * [[Makefile Tutorial]]
 * [[sockets]]
