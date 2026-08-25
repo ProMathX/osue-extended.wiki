@@ -20,7 +20,7 @@ Please consider our coding guidelines published in the TUWEL course.
 
 * [[OSUE Einführungstutorial]] (the lab basics, in German)
 * [[Doxygen Primer]]
-* [[Makefile Tutorial]]
+* [[Makefile-Tutorial]]
 * [[sockets]]
 * [[fork/exec and unnamed pipes]]
 * [[gdb]] - debugging C programs
