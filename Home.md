@@ -9,7 +9,7 @@
 
 ## Exercises
 
-(All) [exercises](https://github.com/osue-tuwien/exercises) are located here on GitHub.
+(All) [exercises](https://github.com/promathx/osue-extended) are located here on GitHub.
 Please consider our coding guidelines published in the TUWEL course.
 
 * Task 1B: [[dicerace]]
