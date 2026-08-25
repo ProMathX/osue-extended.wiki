@@ -1,0 +1,1 @@
+Das ist ein Revival,  weil es mich ankotzt, dass jeder scheiß irgendwo im verschissenen Vowi rumliegt und jeder nur KI nutzt und nicht sein Hirn
