@@ -4,8 +4,8 @@
 
 ## Exams
 
-* [[Hints für den ersten Test]]
-* [[Hints für den zweiten Test]]
+* [[erster test]]
+* [[Zweiter Test]]
 
 ## Exercises
 
