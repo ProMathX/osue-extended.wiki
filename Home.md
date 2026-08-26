@@ -1,6 +1,21 @@
 # Welcome to the OSUE wiki!
+# Achtung: Dieses Wiki ist aus 2019 Ergänzungen sind markiert
 
-*This wiki is not maintained any more!*
+Betriebssysteme war laut dem alten Curriculum (vor 2023) ein Pflichtfach
+
+[2019](https://curricula.fsinf.at/data/pdf/033-534-2019-06-27-curriculum.pdf) Auf der Seite 6
+[2022](https://curricula.fsinf.at/data/pdf/033-534-2022-06-29-curriculum.pdf) Auf der Seite 6
+
+Aufgrund der niedrigen LVA-Anmeldungen ab 2023, geht dieses Fach vor die Hunde, der Schwierigkeitsgrad wurde "gesenkt"-> es gibt seit 2023 immer die gleichen [Tests](https://vowi.fsinf.at/wiki/TU_Wien:Betriebssysteme_VU_(Puschner))
+
+>Bzgl. Theorietest: 1. Beispiel ist immer Semaphoren, 2. Beispiel ist im Regelfall entweder Scheduling (RR, HRRN, ...), Page Replacement (Clock, usw.) oder Deadlock (Banker's Algorithm; dieses komische Diagramm da, ...), für die Theoriefragen sollte man Altfragen üben!
+
+>2025W waren die Programmiertests sehr ähnlich wie 2024W. Es sollte sich auf jeden Fall auszahlen, die alten Tests [siehe unten](https://vowi.fsinf.at/wiki/TU_Wien:Betriebssysteme_VU_(Puschner)#Materialien) zu machen oder zumindest anzuschauen, dann findet man sich beim Test viel schneller zurecht. 
+
+
+---
+
+*This wiki is not maintained any more!* But it is now!
 
 ## Exams
 
