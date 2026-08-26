@@ -3,8 +3,8 @@
 
 Betriebssysteme war laut dem alten Curriculum (vor 2023) ein Pflichtfach
 
-[2019](https://curricula.fsinf.at/data/pdf/033-534-2019-06-27-curriculum.pdf) Auf der Seite 6
-[2022](https://curricula.fsinf.at/data/pdf/033-534-2022-06-29-curriculum.pdf) Auf der Seite 6
+* [2019](https://curricula.fsinf.at/data/pdf/033-534-2019-06-27-curriculum.pdf) Auf der Seite 6
+* [2022](https://curricula.fsinf.at/data/pdf/033-534-2022-06-29-curriculum.pdf) Auf der Seite 6
 
 Aufgrund der niedrigen LVA-Anmeldungen ab 2023, geht dieses Fach vor die Hunde, der Schwierigkeitsgrad wurde "gesenkt"-> es gibt seit 2023 immer die gleichen [Tests](https://vowi.fsinf.at/wiki/TU_Wien:Betriebssysteme_VU_(Puschner))
 
