@@ -1,3 +1,5 @@
+# Achtung: Dieses Wiki ist aus 2019 Ergänzungen sind markiert
+
 * Stoffumfang wie auf der LVA-HP beschrieben:
 
 Programmiersprache C Argumentbehandlung Makefile Sockets
