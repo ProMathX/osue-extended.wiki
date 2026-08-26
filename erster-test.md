@@ -17,7 +17,7 @@ AFAIK sind die manpages im labor aktuell, trotzdem: schaut ob eure version der m
 
 ---
 
-## Anmerkung
+## Ergänzung
 
 >ihr solltet auch zb einen pointer auf ein array of structs in dem pointer sind an eine funktion uebergeben koennen
 
