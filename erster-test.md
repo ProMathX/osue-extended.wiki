@@ -11,3 +11,44 @@ AFAIK sind die manpages im labor aktuell, trotzdem: schaut ob eure version der m
 * die bewertung ist relativ modular und in teilaufgaben unterteilt fuer die man punkte bekommt. aber achtung: nehmen wir an man loest die erste teilaufgabe und bekommt vom system gesagt dass man 10 punkte hat, dann versucht man die zweite teilaufgabe und erzeugt einen segfault. dann bekommt man keine punkte. egal wo ein segfault auftritt, gibt es dann 0 punkte. ein programm das abstuerzt ist unserer definition nach wertlos. es gibt bei den einsichtnahmen jedes semester studierende die das nicht einsehen. seht es ein und probiert es bei der einsichtnahme nicht einmal. also vlt nach jeder teilaufgabe eine kopie des source files anlegen und dann weiter machen und zum schluss die version abgeben fuer die ihr vom system die meisten punkte bekommen habt. noch ein hint: AFAIK steht zb "git" zur verfuegung, das macht die revisionskontrolle leichter.
 
 * don't panic. es sollte ausreichend zeit sein.
+
+
+---
+
+## Anmerkung
+
+>ihr solltet auch zb einen pointer auf ein array of structs in dem pointer sind an eine funktion uebergeben koennen
+
+
+Konkret dazu: AoS, SoA und AoSoA
+
+
+Wenn man das gesagte 1:1 in C übersetzt kommt das heraus
+
+```C
+#include <stdint.h>
+#include <stdio.h>
+typedef struct Test {
+  uint8_t uid;
+} Test;
+
+void initialize(Test *data, uint8_t value) { data->uid = value; }
+
+int main(int argc, char **argv) {
+  Test test[3] = {0};
+
+  Test *read = &test[0];
+
+  for (int i = 0; i < 3; ++i) {
+    initialize(&read[i], i * 2);
+  }
+
+  for (int i = 0; i < 3; ++i) {
+    printf("%d\n", read[i].uid);
+  }
+
+
+  return 0;
+}
+```
+
