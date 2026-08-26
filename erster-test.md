@@ -26,7 +26,10 @@ Konkret dazu: AoS, SoA und AoSoA
 
 
 Wenn man das gesagte 1:1 in C übersetzt kommt das heraus
+Teilweise sind array of structures geistig behindert.
 
+
+Hier 
 ```C
 #include <stdint.h>
 #include <stdio.h>
@@ -41,9 +44,18 @@ int main(int argc, char **argv) {
 
   Test *read = &test[0];
 
-  for (int i = 0; i < 3; ++i) {
-    initialize(&read[i], i * 2);
+  for (int i = 0; i < 3; ++i) 
+  {
+    Test *loop = &read[i];
+    initialize(loop, i * 2);
   }
+  // ODER
+
+  for (int i = 0; i < 3; ++i) 
+  {
+    initialize(&read[i], i * 2);
+  }  
+  
 
   for (int i = 0; i < 3; ++i) {
     printf("%d\n", read[i].uid);
@@ -52,5 +64,42 @@ int main(int argc, char **argv) {
 
   return 0;
 }
+
+
+
 ```
+
+Also das geistig behinderte an der Sache ist die, `read`, was ein pointer ist, derefenziert automatisch bei `read[i]` 
+Deshlab muss es bei der Funktion eingelesen werden.
+
+
+Hier ohne pointer, was effektiv das gleiche ist.
+```C
+#include <stdint.h>
+#include <stdio.h>
+typedef struct Test {
+  uint8_t uid;
+} Test;
+
+void initialize(Test *data, uint8_t value) { data->uid = value; }
+
+int main(int argc, char **argv) {
+  Test test[3] = {0};
+
+
+  for (int i = 0; i < 3; ++i) {
+    initialize(&test[i], i * 2);
+  }
+
+  for (int i = 0; i < 3; ++i) {
+    printf("%d\n", test[i].uid);
+  }
+
+
+  return 0;
+}
+
+
+```
+
 
