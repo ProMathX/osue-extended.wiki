@@ -12,6 +12,14 @@ Aufgrund der niedrigen LVA-Anmeldungen ab 2023, geht dieses Fach etwas an Popula
 
 >2025W waren die Programmiertests sehr ähnlich wie 2024W. Es sollte sich auf jeden Fall auszahlen, die alten Tests [siehe unten](https://vowi.fsinf.at/wiki/TU_Wien:Betriebssysteme_VU_(Puschner)#Materialien) zu machen oder zumindest anzuschauen, dann findet man sich beim Test viel schneller zurecht. 
 
+## Testinformation
+Ein user aus den TU Discord hat gefragt "Worum gings bei den programmiertests eig?"
+
+>der erste ist glaub einfach argumentbehandlung und semaphores + shared memory
+und der zweite war halt sockets und fork()
+
+
+>yes, erster test war argument parsing und semaphore shared memory shenanigans und 2. war sockets (entweder client oder server side) und fork mit child communication (pipes etc.)
 
 ---
 
