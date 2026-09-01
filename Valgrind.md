@@ -1,3 +1,6 @@
+
+[](https://bytes.usc.edu/cs104/wiki/valgrind/)
+---
 It is useful for diagnosing segmentation faults, memory corruption bugs, double free()s, and other memory management troubles.
 
 ## Caveat lector
