@@ -1,5 +1,9 @@
+## New Stuff
 
-[](https://bytes.usc.edu/cs104/wiki/valgrind/)
+[Cheat Sheet](https://bytes.usc.edu/cs104/wiki/valgrind/)
+
+`valgrind --tool=memcheck --leak-check=yes ./program`
+
 ---
 It is useful for diagnosing segmentation faults, memory corruption bugs, double free()s, and other memory management troubles.
 
