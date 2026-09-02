@@ -4,6 +4,7 @@
 
 `valgrind --tool=memcheck --leak-check=yes ./program`
 
+`valgrind --tool=memcheck --leak-check=yes --leak-check=full --show-leak-kinds=all ./main`
 ---
 It is useful for diagnosing segmentation faults, memory corruption bugs, double free()s, and other memory management troubles.
 
